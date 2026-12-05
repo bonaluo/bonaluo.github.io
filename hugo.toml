@@ -1,0 +1,24 @@
+baseURL = "https://bonaluo.github.io/"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh-cn"
+title = "bonaluo 的博客"
+theme = "PaperMod"
+timeZone = "Asia/Shanghai"
+hasCJKLanguage = true
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 20
+
+[params]
+  ShowToc = true
+  ShowCodeCopyButtons = true
+  ShowReadingTime = true
+  ShowBreadCrumbs = true
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
