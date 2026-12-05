@@ -1,5 +1,7 @@
 baseURL = "https://bonaluo.github.io/"
-languageCode = "zh-cn"
+# 不再设置 languageCode（Hugo 0.158 起弃用并告警）。
+# locale 用于 RSS/OpenGraph；<html lang> 由 defaultContentLanguage 决定，保持 zh-cn。
+locale = "zh-CN"
 defaultContentLanguage = "zh-cn"
 title = "bonaluo 的博客"
 theme = "PaperMod"
